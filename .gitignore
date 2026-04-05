@@ -3,3 +3,4 @@ auth.json
 results/
 test-results/
 playwright-report/
+.claude/skills
