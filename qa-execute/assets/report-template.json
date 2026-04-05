@@ -1,0 +1,34 @@
+{
+  "testId": "AD-002",
+  "timestamp": "2026-04-05T10:00:00.000Z",
+  "phase": "execution",
+  "status": "fail",
+  "headless": true,
+  "specFile": "tests/AD-002.spec.js",
+  "failedStep": 3,
+  "steps": [
+    {
+      "index": 1,
+      "title": "Navigate to /admin/inventory",
+      "status": "pass",
+      "duration_ms": 512,
+      "reason": null
+    },
+    {
+      "index": 2,
+      "title": "Verify inventory table is visible",
+      "status": "pass",
+      "duration_ms": 210,
+      "reason": null
+    },
+    {
+      "index": 3,
+      "title": "Verify product name is visible in admin-product-title",
+      "status": "fail",
+      "duration_ms": 5000,
+      "reason": "Timeout 5000ms exceeded. Waiting for locator('[data-testid=\"admin-product-title\"]') to be visible."
+    }
+  ],
+  "summary": "2/3 steps passed",
+  "rawError": null
+}

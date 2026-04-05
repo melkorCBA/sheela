@@ -1,0 +1,13 @@
+{
+  "name": "sheela",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered QA skill set using Playwright",
+  "scripts": {
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "playwright": "^1.44.0"
+  }
+}
