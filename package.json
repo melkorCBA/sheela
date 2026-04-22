@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@playwright/test": "^1.44.0",
+    "@toon-format/toon": "^2.1.0",
     "playwright": "^1.44.0"
   }
 }

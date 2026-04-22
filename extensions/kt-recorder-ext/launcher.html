@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>KT Recorder</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #1a1a2e;
+      color: #e0e0e0;
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      gap: 16px;
+    }
+    h1   { font-size: 18px; font-weight: 600; color: #e94560; letter-spacing: 0.5px; }
+    p    { font-size: 13px; color: #7a8ba6; }
+    button {
+      margin-top: 8px;
+      padding: 12px 32px;
+      background: #4caf50;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <h1>KT Recorder</h1>
+  <p>Click below to open the recording panel.</p>
+  <button id="btn">Open Side Panel</button>
+  <script src="launcher.js"></script>
+</body>
+</html>

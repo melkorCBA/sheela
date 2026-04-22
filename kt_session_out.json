@@ -1,0 +1,243 @@
+session_id: kt_1775917144235_q35rw
+exported_at: "2026-04-11T14:20:15.759Z"
+events[20]:
+  - type: dom
+    event: click
+    timestamp: 1775917152817
+    testid: auth-login-email
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > input.w-full.rounded:nth-of-type(1)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email","in:password:auth-login-password:Password","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917154932
+    testid: null
+    aria_label: null
+    selector: null
+    text: okay you what you see is the login page
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email","in:password:auth-login-password:Password","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917165016
+    testid: null
+    aria_label: null
+    selector: null
+    text: and if I hit something if I I will login as an admin
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail","in:password:auth-login-password:Password","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: change
+    timestamp: 1775917166340
+    testid: auth-login-email
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > input.w-full.rounded:nth-of-type(1)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917171316
+    testid: null
+    aria_label: null
+    selector: null
+    text: so this is an admin account
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: change
+    timestamp: 1775917174136
+    testid: auth-login-password
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > input.w-full.rounded:nth-of-type(2)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917174363
+    testid: auth-login-submit
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > button.inline-flex.rounded-lg"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: submit
+    timestamp: 1775917174366
+    testid: auth-login-form
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917178633
+    testid: auth-login-password
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > input.w-full.rounded:nth-of-type(2)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917179126
+    testid: auth-login-page
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917186526
+    testid: null
+    aria_label: null
+    selector: null
+    text: "I just logged in and it says invalid credentials, maybe I entered my password wrong."
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917186578
+    testid: auth-login-submit
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > button.inline-flex.rounded-lg"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: submit
+    timestamp: 1775917186581
+    testid: auth-login-form
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917191594
+    testid: null
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dacbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: change
+    timestamp: 1775917199425
+    testid: auth-login-email
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > input.w-full.rounded:nth-of-type(1)"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dadcbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917199473
+    testid: null
+    aria_label: null
+    selector: null
+    text: Why is it saying I am entering merit predictions
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dadcbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917203572
+    testid: null
+    aria_label: null
+    selector: null
+    text: "Okay, where did this go?"
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dadcbds@gmail.com","in:password:auth-login-password:Password:Abcd@123","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: click
+    timestamp: 1775917205581
+    testid: auth-login-submit
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl > button.inline-flex.rounded-lg"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dadcbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: dom
+    event: submit
+    timestamp: 1775917205583
+    testid: auth-login-form
+    aria_label: null
+    selector: "html > body.lato_8113100e-module__PONb8a__variable.playfair_display_35416573-module__DwW0Da__variable > div.storefront-shell.bg-\\[var\\(--color-light-beige\\)\\]:nth-of-type(2) > main.storefront-main > div.mx-auto.max-w-\\[560px\\] > form.space-y-4.rounded-xl"
+    text: null
+    snap:
+      url: "http://localhost:3000/auth/login"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Sign In Invalid login credentials Sign In No account yet? Create one
+      els[8]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","in:email:auth-login-email:Email:dadcbds@gmail.com","in:password:auth-login-password:Password:Abcd@12345","btn:auth-login-submit","a:Create one:/auth/signup"
+  - type: speech
+    event: null
+    timestamp: 1775917215039
+    testid: null
+    aria_label: null
+    selector: null
+    text: getting broke now
+    snap:
+      url: "http://localhost:3000/checkout"
+      title: V-Nimavum Storefront
+      text: V NIMAVUM ADMIN Checkout Your cart is empty. Add products to continue. Back to Cart
+      els[5]: "a:V NIMAVUM:/","a:Cart:/cart","a:Admin:/admin","a:Login:/admin","a:Back to Cart:/cart"

@@ -1,0 +1,87 @@
+session_id: kt_1776754550033_ta5os
+exported_at: "2026-04-21T06:56:54.790Z"
+events[7]:
+  - type: dom
+    event: click
+    timestamp: 1776754569545
+    testid: null
+    aria_label: Search
+    selector: textarea#APjFqb
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: "GmailImages AI Mode Monte-Carlo Masters Tennis tournament ipl sunrisers vs kings how to invoke claude call subagent sunrisers hyderabad vs punjab kings match scorecard Perfect Crown Comedy series ai friendly json alternative Houston City in Texas usd to lkr exmaple.com Google offered in: සිංහල தமிழ்"
+      els[29]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q","btn:Search by voice","btn:Search by image","btn:AI Mode","btn:Delete monte carlo masters from search history","btn:Delete ipl from search history","btn:Delete sunrisers vs kings from search history","btn:Delete how to invoke claude call subagent from search history","btn:Delete sunrisers hyderabad vs punjab kings match scorecard from search history","btn:Delete perfect crown from search history","btn:Delete ai friendly json alternative from search history","btn:Delete houston from search history","btn:Delete usd to lkr from search history","btn:Delete exmaple.com from search history","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: change
+    timestamp: 1776754571683
+    testid: null
+    aria_label: Search
+    selector: textarea#APjFqb
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: GmailImages AI Mode ai dlc white paper amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper ai dlc Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition xains ai g usd to lkr superoffice docs Elden Ring Video game galle indoor stadium
+      els[28]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q:sdsd","btn:Clear","btn:AI Mode","btn:Delete ai dlc white paper from search history","btn:Delete amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper from search history","btn:Delete ai dlc from search history","btn:Delete Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition from search history","btn:Delete xains ai from search history","btn:Delete g from search history","btn:Delete usd to lkr from search history","btn:Delete superoffice docs from search history","btn:Delete elden. ring from search history","btn:Delete galle indoor stadium from search history","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: click
+    timestamp: 1776754571894
+    testid: null
+    aria_label: null
+    selector: "html > body > div.L3eUgb:nth-of-type(2) > div.o3j99.ikrT4e:nth-of-type(4)"
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: "GmailImages AI Mode Google offered in: සිංහල தமிழ் Sri Lanka About Advertising Business How Search works Privacy Terms Settings"
+      els[18]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q:sdsd","btn:Clear","btn:AI Mode","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: click
+    timestamp: 1776754583609
+    testid: null
+    aria_label: Search
+    selector: textarea#APjFqb
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: "GmailImages AI Mode Google offered in: සිංහල தமிழ் Sri Lanka About Advertising Business How Search works Privacy Terms Settings"
+      els[18]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q:sdsd","btn:Clear","btn:AI Mode","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: change
+    timestamp: 1776754588710
+    testid: null
+    aria_label: Search
+    selector: textarea#APjFqb
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: GmailImages AI Mode ai dlc white paper amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper ai dlc Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition xains ai g usd to lkr superoffice docs Elden Ring Video game galle indoor stadium
+      els[29]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q","btn:Search by voice","btn:Search by image","btn:AI Mode","btn:Delete ai dlc white paper from search history","btn:Delete amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper from search history","btn:Delete ai dlc from search history","btn:Delete Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition from search history","btn:Delete xains ai from search history","btn:Delete g from search history","btn:Delete usd to lkr from search history","btn:Delete superoffice docs from search history","btn:Delete elden. ring from search history","btn:Delete galle indoor stadium from search history","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: click
+    timestamp: 1776754603205
+    testid: null
+    aria_label: Search
+    selector: textarea#APjFqb
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: GmailImages AI Mode ai dlc white paper amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper ai dlc Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition xains ai g usd to lkr superoffice docs Elden Ring Video game galle indoor stadium
+      els[29]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q","btn:Search by voice","btn:Search by image","btn:AI Mode","btn:Delete ai dlc white paper from search history","btn:Delete amazon web services 1 ai-driven development lifecycle (ai-dlc) method definition whit paper from search history","btn:Delete ai dlc from search history","btn:Delete Amazon Web Services 1 AI-Driven Development Lifecycle (AI-DLC) Method Definition from search history","btn:Delete xains ai from search history","btn:Delete g from search history","btn:Delete usd to lkr from search history","btn:Delete superoffice docs from search history","btn:Delete elden. ring from search history","btn:Delete galle indoor stadium from search history","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"
+  - type: dom
+    event: click
+    timestamp: 1776754607318
+    testid: null
+    aria_label: null
+    selector: div#LS8OJ
+    text: null
+    snap:
+      url: "https://www.google.com/"
+      title: Google
+      text: "GmailImages AI Mode Google offered in: සිංහල தமிழ் Sri Lanka About Advertising Business How Search works Privacy Terms Settings"
+      els[19]: "a:Gmail :/mail/&ogbl","a:Search for Images :/imghp","a:Search Labs:/search","a:Google apps:/intl/en/about/products","a:Google Account: Chatura Bashika  \n(dadcbds@gmail.com):/SignOutOptions","btn:Add files and tools","ta:q","btn:Search by voice","btn:Search by image","btn:AI Mode","a:සිංහල:/setprefs","a:தமிழ்:/setprefs","a:About:/","a:Advertising:/intl/en_lk/ads/","a:Business:/services/","a:How Search works:/search/howsearchworks/","a:Privacy:/privacy","a:Terms:/terms","btn:Settings"

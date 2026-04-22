@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KT Recorder</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>KT Recorder</h1>
+    <div id="status-badge" class="badge idle">Idle</div>
+  </header>
+
+  <div id="mic-banner" class="mic-banner hidden">
+    <span></span>
+  </div>
+
+  <div id="api-key-bar" class="api-key-bar hidden">
+    <input type="password" id="api-key-input" placeholder="Paste OpenAI API key (sk-…)" autocomplete="off" />
+    <button id="btn-save-key">Save</button>
+  </div>
+
+  <div id="api-key-saved" class="api-key-saved hidden">
+    <span>API key set</span>
+    <button id="btn-clear-key">Change</button>
+  </div>
+
+  <div id="controls">
+    <button id="btn-start">Start Session</button>
+    <button id="btn-pause" disabled>Pause</button>
+    <button id="btn-end" disabled>End &amp; Export</button>
+  </div>
+
+  <main>
+    <!-- Section 1: Browser Events -->
+    <section id="section-events">
+      <h2>Browser Events</h2>
+      <div id="feed-events" class="feed" role="log" aria-live="polite"></div>
+    </section>
+
+    <!-- Section 2: Speech Transcript -->
+    <section id="section-speech">
+      <h2>Speech Transcript</h2>
+      <div id="feed-speech" class="feed" role="log" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
